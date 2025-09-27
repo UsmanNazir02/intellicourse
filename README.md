@@ -216,19 +216,9 @@ Commit your changes (git commit -m 'Add some amazing feature')
 Push to the branch (git push origin feature/amazing-feature)
 Open a Pull Request
 
-📄 License
-This project is licensed under the MIT License - see the LICENSE file for details.
-🙏 Acknowledgments
 
 Built with FastAPI
 Powered by LangChain and LangGraph
 Vector search by Pinecone
 Embeddings by Sentence Transformers
 Web search by Tavily
-
-📞 Support
-If you encounter any issues or have questions, please:
-
-Check the troubleshooting section above
-Search existing GitHub Issues
-Create a new issue with detailed information about the problem
