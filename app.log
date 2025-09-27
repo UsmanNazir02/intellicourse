@@ -1,0 +1,785 @@
+2025-09-27 05:15:11,037 - __main__ - INFO - Starting IntelliCourse on 0.0.0.0:8000
+2025-09-27 05:15:15,249 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:15:15,250 - app.main - INFO - Initializing services...
+2025-09-27 05:15:15,250 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:15:16,247 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:15:19,377 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-09-27 05:16:37,608 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:16:37,609 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:16:37,609 - app.services.vector_store - ERROR - Error initializing Pinecone: module 'pinecone' has no attribute 'init'
+2025-09-27 05:16:37,610 - app.main - ERROR - Failed to start application: module 'pinecone' has no attribute 'init'
+2025-09-27 05:17:39,743 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:17:39,744 - app.main - INFO - Initializing services...
+2025-09-27 05:17:39,744 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:17:41,830 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:17:45,816 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:17:45,817 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:17:45,817 - app.services.vector_store - ERROR - Error initializing Pinecone: name 'pinecone' is not defined
+2025-09-27 05:17:45,818 - app.main - ERROR - Failed to start application: name 'pinecone' is not defined
+2025-09-27 05:18:11,657 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:18:11,658 - app.main - INFO - Initializing services...
+2025-09-27 05:18:11,658 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:18:13,532 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:18:16,835 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:18:16,836 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:18:16,836 - app.services.vector_store - ERROR - Error initializing Pinecone: Pinecone.__init__() got an unexpected keyword argument 'api_key'
+2025-09-27 05:18:16,836 - app.main - ERROR - Failed to start application: Pinecone.__init__() got an unexpected keyword argument 'api_key'
+2025-09-27 05:20:22,791 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:20:22,791 - app.main - INFO - Initializing services...
+2025-09-27 05:20:22,792 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:20:23,809 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:20:27,189 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:20:27,190 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:20:27,190 - app.services.vector_store - ERROR - Error initializing Pinecone: name 'pinecone' is not defined
+2025-09-27 05:20:27,191 - app.main - ERROR - Failed to start application: name 'pinecone' is not defined
+2025-09-27 05:21:05,107 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:21:05,107 - app.main - INFO - Initializing services...
+2025-09-27 05:21:05,107 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:21:06,224 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:21:11,517 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:21:11,518 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:21:14,581 - app.services.vector_store - ERROR - Error initializing Pinecone: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'access-control-allow-origin': '*', 'vary': 'origin,access-control-request-method,access-control-request-headers', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'd7dc601c0b3887e0d0afad0500f46fc6', 'date': 'Sat, 27 Sep 2025 00:21:16 GMT', 'server': 'Google Frontend', 'Content-Length': '94', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource intellicourse-index not found"},"status":404}
+
+2025-09-27 05:21:14,581 - app.main - ERROR - Failed to start application: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'access-control-allow-origin': '*', 'vary': 'origin,access-control-request-method,access-control-request-headers', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'd7dc601c0b3887e0d0afad0500f46fc6', 'date': 'Sat, 27 Sep 2025 00:21:16 GMT', 'server': 'Google Frontend', 'Content-Length': '94', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource intellicourse-index not found"},"status":404}
+
+2025-09-27 05:21:20,148 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:21:20,148 - app.main - INFO - Initializing services...
+2025-09-27 05:21:20,148 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:21:21,206 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:21:24,085 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:21:24,085 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:21:25,034 - app.services.vector_store - ERROR - Error initializing Pinecone: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'access-control-allow-origin': '*', 'vary': 'origin,access-control-request-method,access-control-request-headers', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'a0c52760bc95b2f9f9afa83df2e5d6f4', 'date': 'Sat, 27 Sep 2025 00:21:26 GMT', 'server': 'Google Frontend', 'Content-Length': '94', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource intellicourse-index not found"},"status":404}
+
+2025-09-27 05:21:25,035 - app.main - ERROR - Failed to start application: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'access-control-allow-origin': '*', 'vary': 'origin,access-control-request-method,access-control-request-headers', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'a0c52760bc95b2f9f9afa83df2e5d6f4', 'date': 'Sat, 27 Sep 2025 00:21:26 GMT', 'server': 'Google Frontend', 'Content-Length': '94', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource intellicourse-index not found"},"status":404}
+
+2025-09-27 05:21:31,326 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:21:31,326 - app.main - INFO - Initializing services...
+2025-09-27 05:21:31,326 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:21:32,914 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:21:35,672 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:21:35,673 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:21:39,358 - app.services.vector_store - ERROR - Error initializing Pinecone: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'access-control-allow-origin': '*', 'vary': 'origin,access-control-request-method,access-control-request-headers', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'bff87fefc1f3bcb6af627ca10981678e', 'date': 'Sat, 27 Sep 2025 00:21:41 GMT', 'server': 'Google Frontend', 'Content-Length': '94', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource intellicourse-index not found"},"status":404}
+
+2025-09-27 05:21:39,359 - app.main - ERROR - Failed to start application: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'access-control-allow-origin': '*', 'vary': 'origin,access-control-request-method,access-control-request-headers', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'bff87fefc1f3bcb6af627ca10981678e', 'date': 'Sat, 27 Sep 2025 00:21:41 GMT', 'server': 'Google Frontend', 'Content-Length': '94', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource intellicourse-index not found"},"status":404}
+
+2025-09-27 05:21:44,767 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:21:44,768 - app.main - INFO - Initializing services...
+2025-09-27 05:21:44,768 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:21:45,738 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:21:48,691 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:21:48,692 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:21:51,653 - app.services.vector_store - ERROR - Error initializing Pinecone: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'access-control-allow-origin': '*', 'vary': 'origin,access-control-request-method,access-control-request-headers', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '5a63becc94a42e54b0dac77fe728b407', 'date': 'Sat, 27 Sep 2025 00:21:53 GMT', 'server': 'Google Frontend', 'Content-Length': '94', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource intellicourse-index not found"},"status":404}
+
+2025-09-27 05:21:51,654 - app.main - ERROR - Failed to start application: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'access-control-allow-origin': '*', 'vary': 'origin,access-control-request-method,access-control-request-headers', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '5a63becc94a42e54b0dac77fe728b407', 'date': 'Sat, 27 Sep 2025 00:21:53 GMT', 'server': 'Google Frontend', 'Content-Length': '94', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource intellicourse-index not found"},"status":404}
+
+2025-09-27 05:22:43,711 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:22:43,711 - app.main - INFO - Initializing services...
+2025-09-27 05:22:43,711 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:22:44,708 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:22:48,293 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:22:48,295 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:22:51,358 - app.services.vector_store - ERROR - Error initializing Pinecone: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'access-control-allow-origin': '*', 'vary': 'origin,access-control-request-method,access-control-request-headers', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'd816a9d57463215f261216b251f77d55', 'date': 'Sat, 27 Sep 2025 00:22:53 GMT', 'server': 'Google Frontend', 'Content-Length': '94', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource intellicourse-index not found"},"status":404}
+
+2025-09-27 05:22:51,359 - app.main - ERROR - Failed to start application: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'access-control-allow-origin': '*', 'vary': 'origin,access-control-request-method,access-control-request-headers', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'd816a9d57463215f261216b251f77d55', 'date': 'Sat, 27 Sep 2025 00:22:53 GMT', 'server': 'Google Frontend', 'Content-Length': '94', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource intellicourse-index not found"},"status":404}
+
+2025-09-27 05:23:24,974 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:23:24,974 - app.main - INFO - Initializing services...
+2025-09-27 05:23:24,975 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:23:25,965 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:23:29,040 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:23:29,040 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:23:32,206 - app.services.vector_store - ERROR - Error initializing Pinecone: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'access-control-allow-origin': '*', 'vary': 'origin,access-control-request-method,access-control-request-headers', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '58893fcff96fb1ad3c4fa5c7e91f3911', 'date': 'Sat, 27 Sep 2025 00:23:33 GMT', 'server': 'Google Frontend', 'Content-Length': '94', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource intellicourse-index not found"},"status":404}
+
+2025-09-27 05:23:32,207 - app.main - ERROR - Failed to start application: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'access-control-allow-origin': '*', 'vary': 'origin,access-control-request-method,access-control-request-headers', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '58893fcff96fb1ad3c4fa5c7e91f3911', 'date': 'Sat, 27 Sep 2025 00:23:33 GMT', 'server': 'Google Frontend', 'Content-Length': '94', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource intellicourse-index not found"},"status":404}
+
+2025-09-27 05:24:49,943 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:24:49,944 - app.main - INFO - Initializing services...
+2025-09-27 05:24:49,944 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:24:50,951 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:24:53,932 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:24:53,933 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:24:54,495 - app.services.vector_store - WARNING - Index 'intellicourse-index' not found. Creating it...
+2025-09-27 05:24:54,496 - app.services.vector_store - ERROR - Error initializing Pinecone: name 'ServerlessSpec' is not defined
+2025-09-27 05:24:54,496 - app.main - ERROR - Failed to start application: name 'ServerlessSpec' is not defined
+2025-09-27 05:25:18,668 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:25:18,668 - app.main - INFO - Initializing services...
+2025-09-27 05:25:18,668 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:25:19,619 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:25:23,722 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:25:23,723 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:25:24,340 - app.services.vector_store - WARNING - Index 'intellicourse-index' not found. Creating it...
+2025-09-27 05:25:30,766 - app.services.vector_store - INFO - Index 'intellicourse-index' created successfully
+2025-09-27 05:25:30,767 - app.services.vector_store - INFO - Pinecone index initialized successfully
+2025-09-27 05:25:30,767 - app.services.retriever - INFO - Initializing Google Gemini LLM
+2025-09-27 05:25:30,805 - app.services.retriever - INFO - LLM initialized successfully
+2025-09-27 05:25:30,809 - app.services.agent - INFO - Agent components initialized successfully
+2025-09-27 05:25:30,809 - app.main - INFO - Services initialized successfully
+2025-09-27 05:25:32,343 - app.main - WARNING - Vector store is empty. Please run the document indexing process.
+2025-09-27 05:25:32,343 - app.main - INFO - You can populate the vector store by placing PDF files in the 'data/course_catalogs/' directory and calling the indexing endpoint.
+2025-09-27 05:25:32,343 - app.main - INFO - Application startup completed successfully
+2025-09-27 05:27:30,284 - app.main - INFO - Found 4 PDF files to process
+2025-09-27 05:27:30,284 - app.main - INFO - Processing BIO_Catalog_Fall_2025.pdf
+2025-09-27 05:27:30,286 - app.services.document_processor - INFO - Loading document: data\course_catalogs\BIO_Catalog_Fall_2025.pdf
+2025-09-27 05:27:31,636 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\BIO_Catalog_Fall_2025.pdf
+2025-09-27 05:27:31,637 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 05:27:31,643 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 05:27:31,644 - app.main - INFO - Processing BUS_Catalog_Fall_2025.pdf
+2025-09-27 05:27:31,645 - app.services.document_processor - INFO - Loading document: data\course_catalogs\BUS_Catalog_Fall_2025.pdf
+2025-09-27 05:27:32,183 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\BUS_Catalog_Fall_2025.pdf
+2025-09-27 05:27:32,184 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 05:27:32,188 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 05:27:32,189 - app.main - INFO - Processing CS_Catalog_Fall_2025.pdf
+2025-09-27 05:27:32,190 - app.services.document_processor - INFO - Loading document: data\course_catalogs\CS_Catalog_Fall_2025.pdf
+2025-09-27 05:27:33,199 - app.services.document_processor - INFO - Loaded 5 pages from data\course_catalogs\CS_Catalog_Fall_2025.pdf
+2025-09-27 05:27:33,200 - app.services.document_processor - INFO - Splitting 5 documents into chunks
+2025-09-27 05:27:33,210 - app.services.document_processor - INFO - Created 13 document chunks
+2025-09-27 05:27:33,211 - app.main - INFO - Processing MATH_Catalog_Fall_2025.pdf
+2025-09-27 05:27:33,212 - app.services.document_processor - INFO - Loading document: data\course_catalogs\MATH_Catalog_Fall_2025.pdf
+2025-09-27 05:27:33,752 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\MATH_Catalog_Fall_2025.pdf
+2025-09-27 05:27:33,753 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 05:27:33,760 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 05:27:33,761 - app.main - INFO - Adding 37 document chunks to vector store
+2025-09-27 05:27:33,762 - app.services.vector_store - INFO - Adding 37 documents to vector store
+2025-09-27 05:27:41,605 - app.services.vector_store - INFO - Successfully added 37 documents to vector store
+2025-09-27 05:27:55,792 - app.utils.helpers - INFO - chat_endpoint executed in 0.00 seconds
+2025-09-27 05:27:57,753 - app.utils.helpers - INFO - chat_endpoint executed in 0.00 seconds
+2025-09-27 05:29:40,469 - app.main - INFO - Shutting down IntelliCourse application...
+2025-09-27 05:29:48,338 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:29:48,338 - app.main - INFO - Initializing services...
+2025-09-27 05:29:48,338 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:29:49,392 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:29:53,517 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:29:53,517 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:29:54,459 - app.services.vector_store - INFO - Pinecone index initialized successfully
+2025-09-27 05:29:54,460 - app.services.retriever - INFO - Initializing Google Gemini LLM
+2025-09-27 05:29:54,477 - app.services.retriever - INFO - LLM initialized successfully
+2025-09-27 05:29:54,481 - app.services.agent - INFO - Agent components initialized successfully
+2025-09-27 05:29:54,481 - app.main - INFO - Services initialized successfully
+2025-09-27 05:29:55,771 - app.main - INFO - Vector store contains 37 vectors
+2025-09-27 05:29:55,771 - app.main - INFO - Application startup completed successfully
+2025-09-27 05:30:09,298 - app.api.endpoints.chat - INFO - Processing chat query: 'What are the prerequisites for the machine learning course?...'
+2025-09-27 05:30:09,299 - app.services.agent - INFO - Agent processing query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:30:09,300 - app.services.agent - INFO - Classifying query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:30:10,345 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised NotFound: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:30:12,504 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised NotFound: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:30:16,658 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised NotFound: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:30:24,816 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised NotFound: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:30:41,023 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised NotFound: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:31:13,188 - app.services.agent - ERROR - Error in query classification: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-09-27 05:31:13,189 - app.services.agent - INFO - Processing course-related query
+2025-09-27 05:31:13,189 - app.services.retriever - INFO - Retrieving context for course-related query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:31:13,189 - app.services.vector_store - INFO - Performing similarity search with scores for query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:31:16,602 - app.services.vector_store - INFO - Found 4 similar documents with scores
+2025-09-27 05:31:16,602 - app.services.retriever - INFO - Retrieved 3 relevant documents
+2025-09-27 05:31:16,602 - app.services.retriever - INFO - Generating answer using LLM
+2025-09-27 05:31:17,523 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised NotFound: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:31:19,748 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised NotFound: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:31:23,948 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised NotFound: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:31:32,114 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised NotFound: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:31:48,277 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised NotFound: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:32:20,438 - app.services.retriever - ERROR - Error generating answer: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-09-27 05:32:20,439 - app.services.retriever - ERROR - Error in RAG pipeline: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-09-27 05:32:20,439 - app.services.agent - INFO - Agent processing completed successfully
+2025-09-27 05:32:20,439 - app.utils.helpers - INFO - Query stats: {'query_length': 59, 'source_tool': 'course_retriever', 'query_type': 'course_related', 'processing_time': 0, 'context_count': 0}
+2025-09-27 05:32:20,439 - app.api.endpoints.chat - INFO - Chat query processed successfully
+2025-09-27 05:32:20,440 - app.utils.helpers - INFO - chat_endpoint executed in 131.14 seconds
+2025-09-27 05:36:08,491 - app.main - INFO - Shutting down IntelliCourse application...
+2025-09-27 05:36:17,069 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:36:17,069 - app.main - INFO - Initializing services...
+2025-09-27 05:36:17,069 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:36:18,123 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:36:21,172 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:36:21,172 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:36:22,540 - app.services.vector_store - INFO - Pinecone index initialized successfully
+2025-09-27 05:36:22,541 - app.services.retriever - INFO - Initializing Google Gemini LLM
+2025-09-27 05:36:22,562 - app.services.retriever - INFO - LLM initialized successfully
+2025-09-27 05:36:22,566 - app.services.agent - INFO - Agent components initialized successfully
+2025-09-27 05:36:22,567 - app.main - INFO - Services initialized successfully
+2025-09-27 05:36:24,296 - app.main - INFO - Vector store contains 37 vectors
+2025-09-27 05:36:24,296 - app.main - INFO - Application startup completed successfully
+2025-09-27 05:36:30,228 - app.api.endpoints.chat - INFO - Processing chat query: 'What are the prerequisites for the machine learning course?...'
+2025-09-27 05:36:30,228 - app.services.agent - INFO - Agent processing query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:36:30,229 - app.services.agent - INFO - Classifying query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:36:31,246 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:36:33,535 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:36:37,816 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:36:46,193 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:37:02,501 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:37:34,927 - app.services.agent - ERROR - Error in query classification: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2025-09-27 05:37:34,928 - app.services.agent - INFO - Processing course-related query
+2025-09-27 05:37:34,928 - app.services.retriever - INFO - Retrieving context for course-related query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:37:34,929 - app.services.vector_store - INFO - Performing similarity search with scores for query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:37:37,490 - app.services.vector_store - INFO - Found 4 similar documents with scores
+2025-09-27 05:37:37,491 - app.services.retriever - INFO - Retrieved 3 relevant documents
+2025-09-27 05:37:37,491 - app.services.retriever - INFO - Generating answer using LLM
+2025-09-27 05:37:38,342 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised NotFound: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:37:40,559 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised NotFound: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:37:44,757 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised NotFound: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:37:52,940 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised NotFound: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:38:09,128 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised NotFound: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:38:41,383 - app.services.retriever - ERROR - Error generating answer: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-09-27 05:38:41,383 - app.services.retriever - ERROR - Error in RAG pipeline: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-09-27 05:38:41,384 - app.services.agent - INFO - Agent processing completed successfully
+2025-09-27 05:38:41,384 - app.utils.helpers - INFO - Query stats: {'query_length': 59, 'source_tool': 'course_retriever', 'query_type': 'course_related', 'processing_time': 0, 'context_count': 0}
+2025-09-27 05:38:41,384 - app.api.endpoints.chat - INFO - Chat query processed successfully
+2025-09-27 05:38:41,385 - app.utils.helpers - INFO - chat_endpoint executed in 131.16 seconds
+2025-09-27 05:38:48,818 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:38:48,818 - app.main - INFO - Initializing services...
+2025-09-27 05:38:48,819 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:38:49,746 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:38:52,884 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:38:52,884 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:38:53,875 - app.services.vector_store - INFO - Pinecone index initialized successfully
+2025-09-27 05:38:53,876 - app.services.retriever - INFO - Initializing Google Gemini LLM
+2025-09-27 05:38:53,937 - app.services.retriever - INFO - LLM initialized successfully
+2025-09-27 05:38:53,953 - app.services.agent - INFO - Agent components initialized successfully
+2025-09-27 05:38:53,953 - app.main - INFO - Services initialized successfully
+2025-09-27 05:38:55,145 - app.main - INFO - Vector store contains 37 vectors
+2025-09-27 05:38:55,148 - app.main - INFO - Application startup completed successfully
+2025-09-27 05:38:55,497 - app.api.endpoints.chat - INFO - Processing chat query: 'What are the prerequisites for the machine learning course?...'
+2025-09-27 05:38:55,498 - app.services.agent - INFO - Agent processing query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:38:55,498 - app.services.agent - INFO - Classifying query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:38:55,501 - app.services.agent - ERROR - Error in query classification: GenerativeServiceClient.generate_content() got an unexpected keyword argument 'max_retries'
+2025-09-27 05:38:55,501 - app.services.agent - INFO - Processing course-related query
+2025-09-27 05:38:55,502 - app.services.retriever - INFO - Retrieving context for course-related query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:38:55,502 - app.services.vector_store - INFO - Performing similarity search with scores for query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:38:57,465 - app.services.vector_store - INFO - Found 4 similar documents with scores
+2025-09-27 05:38:57,465 - app.services.retriever - INFO - Retrieved 3 relevant documents
+2025-09-27 05:38:57,466 - app.services.retriever - INFO - Generating answer using LLM
+2025-09-27 05:38:57,467 - app.services.retriever - ERROR - Error generating answer: GenerativeServiceClient.generate_content() got an unexpected keyword argument 'max_retries'
+2025-09-27 05:38:57,468 - app.services.retriever - ERROR - Error in RAG pipeline: GenerativeServiceClient.generate_content() got an unexpected keyword argument 'max_retries'
+2025-09-27 05:38:57,468 - app.services.agent - INFO - Agent processing completed successfully
+2025-09-27 05:38:57,468 - app.utils.helpers - INFO - Query stats: {'query_length': 59, 'source_tool': 'course_retriever', 'query_type': 'course_related', 'processing_time': 0, 'context_count': 0}
+2025-09-27 05:38:57,468 - app.api.endpoints.chat - INFO - Chat query processed successfully
+2025-09-27 05:38:57,468 - app.utils.helpers - INFO - chat_endpoint executed in 1.97 seconds
+2025-09-27 05:39:17,161 - app.api.endpoints.chat - INFO - Processing chat query: 'What are the prerequisites for the machine learning course?...'
+2025-09-27 05:39:17,161 - app.services.agent - INFO - Agent processing query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:39:17,162 - app.services.agent - INFO - Classifying query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:39:17,165 - app.services.agent - ERROR - Error in query classification: GenerativeServiceClient.generate_content() got an unexpected keyword argument 'max_retries'
+2025-09-27 05:39:17,165 - app.services.agent - INFO - Processing course-related query
+2025-09-27 05:39:17,166 - app.services.retriever - INFO - Retrieving context for course-related query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:39:17,166 - app.services.vector_store - INFO - Performing similarity search with scores for query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:39:17,428 - app.services.vector_store - INFO - Found 4 similar documents with scores
+2025-09-27 05:39:17,429 - app.services.retriever - INFO - Retrieved 3 relevant documents
+2025-09-27 05:39:17,430 - app.services.retriever - INFO - Generating answer using LLM
+2025-09-27 05:39:17,432 - app.services.retriever - ERROR - Error generating answer: GenerativeServiceClient.generate_content() got an unexpected keyword argument 'max_retries'
+2025-09-27 05:39:17,433 - app.services.retriever - ERROR - Error in RAG pipeline: GenerativeServiceClient.generate_content() got an unexpected keyword argument 'max_retries'
+2025-09-27 05:39:17,433 - app.services.agent - INFO - Agent processing completed successfully
+2025-09-27 05:39:17,434 - app.utils.helpers - INFO - Query stats: {'query_length': 59, 'source_tool': 'course_retriever', 'query_type': 'course_related', 'processing_time': 0, 'context_count': 0}
+2025-09-27 05:39:17,435 - app.api.endpoints.chat - INFO - Chat query processed successfully
+2025-09-27 05:39:17,435 - app.utils.helpers - INFO - chat_endpoint executed in 0.28 seconds
+2025-09-27 05:41:47,522 - app.main - INFO - Shutting down IntelliCourse application...
+2025-09-27 05:41:54,730 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:41:54,730 - app.main - INFO - Initializing services...
+2025-09-27 05:41:54,731 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:41:55,700 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:41:58,787 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:41:58,788 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:42:02,981 - app.services.vector_store - INFO - Pinecone index initialized successfully
+2025-09-27 05:42:02,982 - app.services.retriever - INFO - Initializing Google Gemini LLM
+2025-09-27 05:42:02,999 - app.services.retriever - INFO - LLM initialized successfully
+2025-09-27 05:42:03,002 - app.services.agent - INFO - Agent components initialized successfully
+2025-09-27 05:42:03,003 - app.main - INFO - Services initialized successfully
+2025-09-27 05:42:04,339 - app.main - INFO - Vector store contains 37 vectors
+2025-09-27 05:42:04,339 - app.main - INFO - Application startup completed successfully
+2025-09-27 05:42:08,506 - app.api.endpoints.chat - INFO - Processing chat query: 'What are the prerequisites for the machine learning course?...'
+2025-09-27 05:42:08,508 - app.services.agent - INFO - Agent processing query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:42:08,508 - app.services.agent - INFO - Classifying query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:42:09,656 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:42:12,011 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:42:16,311 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:42:24,614 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:42:40,990 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:43:13,411 - app.services.agent - ERROR - Error in query classification: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2025-09-27 05:43:13,413 - app.services.agent - INFO - Processing course-related query
+2025-09-27 05:43:13,413 - app.services.retriever - INFO - Retrieving context for course-related query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:43:13,413 - app.services.vector_store - INFO - Performing similarity search with scores for query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:43:16,018 - app.services.vector_store - INFO - Found 4 similar documents with scores
+2025-09-27 05:43:16,018 - app.services.retriever - INFO - Retrieved 3 relevant documents
+2025-09-27 05:43:16,019 - app.services.retriever - INFO - Generating answer using LLM
+2025-09-27 05:43:16,020 - app.services.retriever - ERROR - Error generating answer: GenerativeServiceClient.generate_content() got an unexpected keyword argument 'max_retries'
+2025-09-27 05:43:16,021 - app.services.retriever - ERROR - Error in RAG pipeline: GenerativeServiceClient.generate_content() got an unexpected keyword argument 'max_retries'
+2025-09-27 05:43:16,021 - app.services.agent - INFO - Agent processing completed successfully
+2025-09-27 05:43:16,021 - app.utils.helpers - INFO - Query stats: {'query_length': 59, 'source_tool': 'course_retriever', 'query_type': 'course_related', 'processing_time': 0, 'context_count': 0}
+2025-09-27 05:43:16,021 - app.api.endpoints.chat - INFO - Chat query processed successfully
+2025-09-27 05:43:16,022 - app.utils.helpers - INFO - chat_endpoint executed in 67.52 seconds
+2025-09-27 05:43:55,004 - app.main - INFO - Shutting down IntelliCourse application...
+2025-09-27 05:44:02,685 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:44:02,686 - app.main - INFO - Initializing services...
+2025-09-27 05:44:02,686 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:44:03,700 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:44:16,655 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:44:16,656 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:44:17,666 - app.services.vector_store - INFO - Pinecone index initialized successfully
+2025-09-27 05:44:17,667 - app.services.retriever - INFO - Initializing Google Gemini LLM
+2025-09-27 05:44:17,685 - app.services.retriever - INFO - LLM initialized successfully
+2025-09-27 05:44:17,688 - app.services.agent - INFO - Agent components initialized successfully
+2025-09-27 05:44:17,688 - app.main - INFO - Services initialized successfully
+2025-09-27 05:44:18,903 - app.main - INFO - Vector store contains 37 vectors
+2025-09-27 05:44:18,904 - app.main - INFO - Application startup completed successfully
+2025-09-27 05:44:25,917 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:44:25,918 - app.main - INFO - Initializing services...
+2025-09-27 05:44:25,918 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:44:26,867 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:44:30,137 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:44:30,138 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:44:31,170 - app.services.vector_store - INFO - Pinecone index initialized successfully
+2025-09-27 05:44:31,171 - app.services.retriever - INFO - Initializing Google Gemini LLM
+2025-09-27 05:44:31,190 - app.services.retriever - INFO - LLM initialized successfully
+2025-09-27 05:44:31,193 - app.services.agent - INFO - Agent components initialized successfully
+2025-09-27 05:44:31,194 - app.main - INFO - Services initialized successfully
+2025-09-27 05:44:32,208 - app.main - INFO - Vector store contains 37 vectors
+2025-09-27 05:44:32,208 - app.main - INFO - Application startup completed successfully
+2025-09-27 05:44:33,798 - app.api.endpoints.chat - INFO - Processing chat query: 'What are the prerequisites for the machine learning course?...'
+2025-09-27 05:44:33,799 - app.services.agent - INFO - Agent processing query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:44:33,799 - app.services.agent - INFO - Classifying query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:44:34,959 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:44:37,417 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:44:41,714 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:44:49,982 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:45:06,289 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:45:38,575 - app.services.agent - ERROR - Error in query classification: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2025-09-27 05:45:38,576 - app.services.agent - INFO - Processing course-related query
+2025-09-27 05:45:38,576 - app.services.retriever - INFO - Retrieving context for course-related query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:45:38,577 - app.services.vector_store - INFO - Performing similarity search with scores for query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:45:45,541 - app.services.vector_store - INFO - Found 4 similar documents with scores
+2025-09-27 05:45:45,541 - app.services.retriever - INFO - Retrieved 3 relevant documents
+2025-09-27 05:45:45,542 - app.services.retriever - INFO - Generating answer using LLM
+2025-09-27 05:45:47,087 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:45:51,509 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:45:56,169 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:46:04,480 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:46:20,784 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised NotFound: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions.
+2025-09-27 05:46:53,063 - app.services.retriever - ERROR - Error generating answer: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2025-09-27 05:46:53,064 - app.services.retriever - ERROR - Error in RAG pipeline: 404 Publisher Model `projects/generativelanguage-ga/locations/us-central1/publishers/google/models/gemini-1.5-flash-002` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+2025-09-27 05:46:53,065 - app.services.agent - INFO - Agent processing completed successfully
+2025-09-27 05:46:53,066 - app.utils.helpers - INFO - Query stats: {'query_length': 59, 'source_tool': 'course_retriever', 'query_type': 'course_related', 'processing_time': 0, 'context_count': 0}
+2025-09-27 05:46:53,068 - app.api.endpoints.chat - INFO - Chat query processed successfully
+2025-09-27 05:46:53,068 - app.utils.helpers - INFO - chat_endpoint executed in 139.27 seconds
+2025-09-27 05:48:57,434 - app.main - INFO - Shutting down IntelliCourse application...
+2025-09-27 05:49:05,420 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:49:05,420 - app.main - INFO - Initializing services...
+2025-09-27 05:49:05,420 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:49:06,450 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:49:09,908 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:49:09,910 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:49:14,839 - app.services.vector_store - INFO - Pinecone index initialized successfully
+2025-09-27 05:49:14,841 - app.services.retriever - INFO - Initializing Google Gemini LLM
+2025-09-27 05:49:14,891 - app.services.retriever - INFO - LLM initialized successfully
+2025-09-27 05:49:14,899 - app.services.agent - INFO - Agent components initialized successfully
+2025-09-27 05:49:14,899 - app.main - INFO - Services initialized successfully
+2025-09-27 05:49:16,751 - app.main - INFO - Vector store contains 37 vectors
+2025-09-27 05:49:16,752 - app.main - INFO - Application startup completed successfully
+2025-09-27 05:49:21,784 - app.api.endpoints.chat - INFO - Processing chat query: 'What are the prerequisites for the machine learning course?...'
+2025-09-27 05:49:21,784 - app.services.agent - INFO - Agent processing query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:49:21,785 - app.services.agent - INFO - Classifying query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:49:22,689 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised NotFound: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:49:24,942 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised NotFound: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:49:29,139 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised NotFound: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:49:37,341 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised NotFound: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:49:53,512 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised NotFound: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:50:25,676 - app.services.agent - ERROR - Error in query classification: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-09-27 05:50:25,677 - app.services.agent - INFO - Processing course-related query
+2025-09-27 05:50:25,678 - app.services.retriever - INFO - Retrieving context for course-related query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:50:25,678 - app.services.vector_store - INFO - Performing similarity search with scores for query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:50:31,355 - app.services.vector_store - INFO - Found 4 similar documents with scores
+2025-09-27 05:50:31,356 - app.services.retriever - INFO - Retrieved 3 relevant documents
+2025-09-27 05:50:31,356 - app.services.retriever - INFO - Generating answer using LLM
+2025-09-27 05:50:32,216 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised NotFound: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:50:34,469 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised NotFound: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:50:38,669 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised NotFound: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:50:46,835 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised NotFound: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:51:03,037 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised NotFound: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:51:35,293 - app.services.retriever - ERROR - Error generating answer: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-09-27 05:51:35,294 - app.services.retriever - ERROR - Error in RAG pipeline: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-09-27 05:51:35,295 - app.services.agent - INFO - Agent processing completed successfully
+2025-09-27 05:51:35,295 - app.utils.helpers - INFO - Query stats: {'query_length': 59, 'source_tool': 'course_retriever', 'query_type': 'course_related', 'processing_time': 0, 'context_count': 0}
+2025-09-27 05:51:35,297 - app.api.endpoints.chat - INFO - Chat query processed successfully
+2025-09-27 05:51:35,297 - app.utils.helpers - INFO - chat_endpoint executed in 133.51 seconds
+2025-09-27 05:53:43,498 - app.main - INFO - Shutting down IntelliCourse application...
+2025-09-27 05:53:52,162 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:53:52,163 - app.main - INFO - Initializing services...
+2025-09-27 05:53:52,163 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:53:53,965 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:53:58,250 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:53:58,251 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:53:59,616 - app.services.vector_store - INFO - Pinecone index initialized successfully
+2025-09-27 05:53:59,617 - app.services.retriever - INFO - Initializing Google Gemini LLM
+2025-09-27 05:53:59,636 - app.services.retriever - INFO - LLM initialized successfully
+2025-09-27 05:53:59,640 - app.services.agent - INFO - Agent components initialized successfully
+2025-09-27 05:53:59,640 - app.main - INFO - Services initialized successfully
+2025-09-27 05:54:00,711 - app.main - INFO - Vector store contains 37 vectors
+2025-09-27 05:54:00,712 - app.main - INFO - Application startup completed successfully
+2025-09-27 05:54:59,391 - app.main - INFO - Shutting down IntelliCourse application...
+2025-09-27 05:55:07,331 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:55:07,332 - app.main - INFO - Initializing services...
+2025-09-27 05:55:07,332 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:55:08,431 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:55:13,661 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:55:13,661 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:55:17,449 - app.services.vector_store - INFO - Pinecone index initialized successfully
+2025-09-27 05:55:17,452 - app.services.retriever - INFO - Initializing Google Gemini LLM
+2025-09-27 05:55:17,502 - app.services.retriever - INFO - LLM initialized successfully
+2025-09-27 05:55:17,510 - app.services.agent - INFO - Agent components initialized successfully
+2025-09-27 05:55:17,511 - app.main - INFO - Services initialized successfully
+2025-09-27 05:55:19,359 - app.main - INFO - Vector store contains 37 vectors
+2025-09-27 05:55:19,360 - app.main - INFO - Application startup completed successfully
+2025-09-27 05:55:36,352 - app.main - INFO - Shutting down IntelliCourse application...
+2025-09-27 05:55:43,580 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:55:43,581 - app.main - INFO - Initializing services...
+2025-09-27 05:55:43,581 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:55:45,008 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:55:49,730 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:55:49,730 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:55:52,606 - app.services.vector_store - INFO - Pinecone index initialized successfully
+2025-09-27 05:55:52,607 - app.services.retriever - INFO - Initializing Google Gemini LLM
+2025-09-27 05:55:52,625 - app.services.retriever - INFO - LLM initialized successfully
+2025-09-27 05:55:52,629 - app.services.agent - INFO - Agent components initialized successfully
+2025-09-27 05:55:52,630 - app.main - INFO - Services initialized successfully
+2025-09-27 05:55:55,343 - app.main - INFO - Vector store contains 37 vectors
+2025-09-27 05:55:55,343 - app.main - INFO - Application startup completed successfully
+2025-09-27 05:55:55,373 - app.api.endpoints.chat - INFO - Processing chat query: 'What are the prerequisites for the machine learning course?...'
+2025-09-27 05:55:55,374 - app.services.agent - INFO - Agent processing query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:55:55,374 - app.services.agent - INFO - Classifying query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:55:57,928 - app.services.agent - INFO - Query classified as: course_related
+2025-09-27 05:55:57,929 - app.services.agent - INFO - Processing course-related query
+2025-09-27 05:55:57,930 - app.services.retriever - INFO - Retrieving context for course-related query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:55:57,930 - app.services.vector_store - INFO - Performing similarity search with scores for query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:56:01,911 - app.services.vector_store - INFO - Found 4 similar documents with scores
+2025-09-27 05:56:01,912 - app.services.retriever - INFO - Retrieved 3 relevant documents
+2025-09-27 05:56:01,912 - app.services.retriever - INFO - Generating answer using LLM
+2025-09-27 05:56:04,276 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised NotFound: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:56:06,846 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised NotFound: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:56:11,015 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised NotFound: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:56:19,227 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised NotFound: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:56:35,389 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised NotFound: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-09-27 05:57:07,567 - app.services.retriever - ERROR - Error generating answer: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-09-27 05:57:07,568 - app.services.retriever - ERROR - Error in RAG pipeline: 404 models/gemini-2.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-09-27 05:57:07,568 - app.services.agent - INFO - Agent processing completed successfully
+2025-09-27 05:57:07,569 - app.utils.helpers - INFO - Query stats: {'query_length': 59, 'source_tool': 'course_retriever', 'query_type': 'course_related', 'processing_time': 0, 'context_count': 0}
+2025-09-27 05:57:07,569 - app.api.endpoints.chat - INFO - Chat query processed successfully
+2025-09-27 05:57:07,569 - app.utils.helpers - INFO - chat_endpoint executed in 72.20 seconds
+2025-09-27 05:57:07,675 - app.main - INFO - Shutting down IntelliCourse application...
+2025-09-27 05:57:14,664 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 05:57:14,665 - app.main - INFO - Initializing services...
+2025-09-27 05:57:14,665 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:57:15,656 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 05:57:18,634 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 05:57:18,634 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 05:57:23,609 - app.services.vector_store - INFO - Pinecone index initialized successfully
+2025-09-27 05:57:23,610 - app.services.retriever - INFO - Initializing Google Gemini LLM
+2025-09-27 05:57:23,627 - app.services.retriever - INFO - LLM initialized successfully
+2025-09-27 05:57:23,632 - app.services.agent - INFO - Agent components initialized successfully
+2025-09-27 05:57:23,632 - app.main - INFO - Services initialized successfully
+2025-09-27 05:57:24,873 - app.main - INFO - Vector store contains 37 vectors
+2025-09-27 05:57:24,873 - app.main - INFO - Application startup completed successfully
+2025-09-27 05:57:41,115 - app.api.endpoints.chat - INFO - Processing chat query: 'What are the prerequisites for the machine learning course?...'
+2025-09-27 05:57:41,116 - app.services.agent - INFO - Agent processing query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:57:41,116 - app.services.agent - INFO - Classifying query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:57:42,897 - app.services.agent - INFO - Query classified as: course_related
+2025-09-27 05:57:42,898 - app.services.agent - INFO - Processing course-related query
+2025-09-27 05:57:42,898 - app.services.retriever - INFO - Retrieving context for course-related query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:57:42,898 - app.services.vector_store - INFO - Performing similarity search with scores for query: 'What are the prerequisites for the machine learnin...'
+2025-09-27 05:57:44,739 - app.services.vector_store - INFO - Found 4 similar documents with scores
+2025-09-27 05:57:44,739 - app.services.retriever - INFO - Retrieved 3 relevant documents
+2025-09-27 05:57:44,739 - app.services.retriever - INFO - Generating answer using LLM
+2025-09-27 05:57:46,584 - app.services.retriever - INFO - Answer generated successfully
+2025-09-27 05:57:46,584 - app.services.agent - INFO - Agent processing completed successfully
+2025-09-27 05:57:46,585 - app.utils.helpers - INFO - Query stats: {'query_length': 59, 'source_tool': 'course_retriever', 'query_type': 'course_related', 'processing_time': 0, 'context_count': 3}
+2025-09-27 05:57:46,585 - app.api.endpoints.chat - INFO - Chat query processed successfully
+2025-09-27 05:57:46,585 - app.utils.helpers - INFO - chat_endpoint executed in 5.47 seconds
+2025-09-27 06:00:09,239 - app.api.endpoints.chat - INFO - Processing chat query: 'Can you tell me who teaches the course Introduction to Programming (CS 101) and does the course have...'
+2025-09-27 06:00:09,239 - app.services.agent - INFO - Agent processing query: 'Can you tell me who teaches the course Introductio...'
+2025-09-27 06:00:09,240 - app.services.agent - INFO - Classifying query: 'Can you tell me who teaches the course Introductio...'
+2025-09-27 06:00:09,885 - app.services.agent - INFO - Query classified as: course_related
+2025-09-27 06:00:09,885 - app.services.agent - INFO - Processing course-related query
+2025-09-27 06:00:09,885 - app.services.retriever - INFO - Retrieving context for course-related query: 'Can you tell me who teaches the course Introductio...'
+2025-09-27 06:00:09,885 - app.services.vector_store - INFO - Performing similarity search with scores for query: 'Can you tell me who teaches the course Introductio...'
+2025-09-27 06:00:11,073 - app.services.vector_store - INFO - Found 4 similar documents with scores
+2025-09-27 06:00:11,074 - app.services.retriever - INFO - Retrieved 4 relevant documents
+2025-09-27 06:00:11,074 - app.services.retriever - INFO - Generating answer using LLM
+2025-09-27 06:00:12,965 - app.services.retriever - INFO - Answer generated successfully
+2025-09-27 06:00:12,966 - app.services.agent - INFO - Agent processing completed successfully
+2025-09-27 06:00:12,966 - app.utils.helpers - INFO - Query stats: {'query_length': 119, 'source_tool': 'course_retriever', 'query_type': 'course_related', 'processing_time': 0, 'context_count': 4}
+2025-09-27 06:00:12,966 - app.api.endpoints.chat - INFO - Chat query processed successfully
+2025-09-27 06:00:12,967 - app.utils.helpers - INFO - chat_endpoint executed in 3.73 seconds
+2025-09-27 06:01:24,396 - app.main - INFO - Found 4 PDF files to process
+2025-09-27 06:01:24,396 - app.main - INFO - Processing BIO_Catalog_Fall_2025.pdf
+2025-09-27 06:01:24,397 - app.services.document_processor - INFO - Loading document: data\course_catalogs\BIO_Catalog_Fall_2025.pdf
+2025-09-27 06:01:24,706 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\BIO_Catalog_Fall_2025.pdf
+2025-09-27 06:01:24,706 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 06:01:24,709 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 06:01:24,710 - app.main - INFO - Processing BUS_Catalog_Fall_2025.pdf
+2025-09-27 06:01:24,710 - app.services.document_processor - INFO - Loading document: data\course_catalogs\BUS_Catalog_Fall_2025.pdf
+2025-09-27 06:01:25,075 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\BUS_Catalog_Fall_2025.pdf
+2025-09-27 06:01:25,075 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 06:01:25,077 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 06:01:25,078 - app.main - INFO - Processing CS_Catalog_Fall_2025.pdf
+2025-09-27 06:01:25,078 - app.services.document_processor - INFO - Loading document: data\course_catalogs\CS_Catalog_Fall_2025.pdf
+2025-09-27 06:01:25,398 - app.services.document_processor - INFO - Loaded 5 pages from data\course_catalogs\CS_Catalog_Fall_2025.pdf
+2025-09-27 06:01:25,398 - app.services.document_processor - INFO - Splitting 5 documents into chunks
+2025-09-27 06:01:25,400 - app.services.document_processor - INFO - Created 13 document chunks
+2025-09-27 06:01:25,401 - app.main - INFO - Processing MATH_Catalog_Fall_2025.pdf
+2025-09-27 06:01:25,401 - app.services.document_processor - INFO - Loading document: data\course_catalogs\MATH_Catalog_Fall_2025.pdf
+2025-09-27 06:01:25,737 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\MATH_Catalog_Fall_2025.pdf
+2025-09-27 06:01:25,739 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 06:01:25,740 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 06:01:25,740 - app.main - INFO - Adding 37 document chunks to vector store
+2025-09-27 06:01:25,741 - app.services.vector_store - INFO - Adding 37 documents to vector store
+2025-09-27 06:01:30,615 - app.services.vector_store - INFO - Successfully added 37 documents to vector store
+2025-09-27 06:05:14,722 - app.main - INFO - Shutting down IntelliCourse application...
+2025-09-27 06:05:22,309 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 06:05:22,309 - app.main - INFO - Initializing services...
+2025-09-27 06:05:22,309 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 06:05:23,526 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 06:05:27,339 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 06:05:27,340 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 06:05:31,483 - app.services.vector_store - INFO - Pinecone index initialized successfully
+2025-09-27 06:05:31,483 - app.services.retriever - INFO - Initializing Google Gemini LLM
+2025-09-27 06:05:31,504 - app.services.retriever - INFO - LLM initialized successfully
+2025-09-27 06:05:31,508 - app.services.agent - INFO - Agent components initialized successfully
+2025-09-27 06:05:31,509 - app.main - INFO - Services initialized successfully
+2025-09-27 06:05:32,609 - app.main - INFO - Vector store contains 74 vectors
+2025-09-27 06:05:32,609 - app.main - INFO - Application startup completed successfully
+2025-09-27 06:05:44,875 - app.main - INFO - Found 4 PDF files to process
+2025-09-27 06:05:44,876 - app.main - INFO - Processing BIO_Catalog_Fall_2025.pdf
+2025-09-27 06:05:44,876 - app.services.document_processor - INFO - Loading document: data\course_catalogs\BIO_Catalog_Fall_2025.pdf
+2025-09-27 06:05:45,204 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\BIO_Catalog_Fall_2025.pdf
+2025-09-27 06:05:45,204 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 06:05:45,207 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 06:05:45,208 - app.main - INFO - Processing BUS_Catalog_Fall_2025.pdf
+2025-09-27 06:05:45,208 - app.services.document_processor - INFO - Loading document: data\course_catalogs\BUS_Catalog_Fall_2025.pdf
+2025-09-27 06:05:45,613 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\BUS_Catalog_Fall_2025.pdf
+2025-09-27 06:05:45,613 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 06:05:45,615 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 06:05:45,616 - app.main - INFO - Processing CS_Catalog_Fall_2025.pdf
+2025-09-27 06:05:45,616 - app.services.document_processor - INFO - Loading document: data\course_catalogs\CS_Catalog_Fall_2025.pdf
+2025-09-27 06:05:46,189 - app.services.document_processor - INFO - Loaded 5 pages from data\course_catalogs\CS_Catalog_Fall_2025.pdf
+2025-09-27 06:05:46,189 - app.services.document_processor - INFO - Splitting 5 documents into chunks
+2025-09-27 06:05:46,193 - app.services.document_processor - INFO - Created 13 document chunks
+2025-09-27 06:05:46,194 - app.main - INFO - Processing MATH_Catalog_Fall_2025.pdf
+2025-09-27 06:05:46,194 - app.services.document_processor - INFO - Loading document: data\course_catalogs\MATH_Catalog_Fall_2025.pdf
+2025-09-27 06:05:46,441 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\MATH_Catalog_Fall_2025.pdf
+2025-09-27 06:05:46,442 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 06:05:46,446 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 06:05:46,446 - app.main - INFO - Adding 37 document chunks to vector store
+2025-09-27 06:05:46,446 - app.services.vector_store - INFO - Adding 37 documents to vector store
+2025-09-27 06:05:52,778 - app.services.vector_store - INFO - Successfully added 37 documents to vector store
+2025-09-27 06:06:07,226 - app.api.endpoints.chat - INFO - Processing chat query: 'Can you tell me who teaches the course Introduction to Programming (CS 101) and does the course have...'
+2025-09-27 06:06:07,226 - app.services.agent - INFO - Agent processing query: 'Can you tell me who teaches the course Introductio...'
+2025-09-27 06:06:07,227 - app.services.agent - INFO - Classifying query: 'Can you tell me who teaches the course Introductio...'
+2025-09-27 06:06:08,919 - app.services.agent - INFO - Query classified as: course_related
+2025-09-27 06:06:08,919 - app.services.agent - INFO - Processing course-related query
+2025-09-27 06:06:08,919 - app.services.retriever - INFO - Retrieving context for course-related query: 'Can you tell me who teaches the course Introductio...'
+2025-09-27 06:06:08,920 - app.services.vector_store - INFO - Performing similarity search with scores for query: 'Can you tell me who teaches the course Introductio...'
+2025-09-27 06:06:09,377 - app.services.vector_store - INFO - Found 4 similar documents with scores
+2025-09-27 06:06:09,377 - app.services.retriever - INFO - Retrieved 4 relevant documents
+2025-09-27 06:06:09,378 - app.services.retriever - INFO - Generating answer using LLM
+2025-09-27 06:06:14,551 - app.services.retriever - INFO - Answer generated successfully
+2025-09-27 06:06:14,551 - app.services.agent - INFO - Agent processing completed successfully
+2025-09-27 06:06:14,551 - app.utils.helpers - INFO - Query stats: {'query_length': 119, 'source_tool': 'course_retriever', 'query_type': 'course_related', 'processing_time': 0, 'context_count': 4}
+2025-09-27 06:06:14,552 - app.api.endpoints.chat - INFO - Chat query processed successfully
+2025-09-27 06:06:14,552 - app.utils.helpers - INFO - chat_endpoint executed in 7.33 seconds
+2025-09-27 06:08:21,731 - app.main - INFO - Shutting down IntelliCourse application...
+2025-09-27 06:08:29,247 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 06:08:29,247 - app.main - INFO - Initializing services...
+2025-09-27 06:08:29,248 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 06:08:30,206 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 06:08:32,983 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 06:08:32,984 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 06:08:34,635 - app.services.vector_store - INFO - Pinecone index initialized successfully
+2025-09-27 06:08:34,637 - app.services.retriever - INFO - Initializing Google Gemini LLM
+2025-09-27 06:08:34,655 - app.services.retriever - INFO - LLM initialized successfully
+2025-09-27 06:08:34,660 - app.services.agent - INFO - Agent components initialized successfully
+2025-09-27 06:08:34,660 - app.main - INFO - Services initialized successfully
+2025-09-27 06:08:35,896 - app.main - INFO - Vector store contains 111 vectors
+2025-09-27 06:08:35,897 - app.main - INFO - Application startup completed successfully
+2025-09-27 06:08:47,305 - app.main - INFO - Found 4 PDF files to process
+2025-09-27 06:08:47,305 - app.main - INFO - Processing BIO_Catalog_Fall_2025.pdf
+2025-09-27 06:08:47,306 - app.services.document_processor - INFO - Loading document: data\course_catalogs\BIO_Catalog_Fall_2025.pdf
+2025-09-27 06:08:47,584 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\BIO_Catalog_Fall_2025.pdf
+2025-09-27 06:08:47,585 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 06:08:47,588 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 06:08:47,588 - app.main - INFO - Processing BUS_Catalog_Fall_2025.pdf
+2025-09-27 06:08:47,588 - app.services.document_processor - INFO - Loading document: data\course_catalogs\BUS_Catalog_Fall_2025.pdf
+2025-09-27 06:08:47,880 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\BUS_Catalog_Fall_2025.pdf
+2025-09-27 06:08:47,881 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 06:08:47,882 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 06:08:47,882 - app.main - INFO - Processing CS_Catalog_Fall_2025.pdf
+2025-09-27 06:08:47,882 - app.services.document_processor - INFO - Loading document: data\course_catalogs\CS_Catalog_Fall_2025.pdf
+2025-09-27 06:08:48,218 - app.services.document_processor - INFO - Loaded 5 pages from data\course_catalogs\CS_Catalog_Fall_2025.pdf
+2025-09-27 06:08:48,218 - app.services.document_processor - INFO - Splitting 5 documents into chunks
+2025-09-27 06:08:48,222 - app.services.document_processor - INFO - Created 13 document chunks
+2025-09-27 06:08:48,222 - app.main - INFO - Processing MATH_Catalog_Fall_2025.pdf
+2025-09-27 06:08:48,222 - app.services.document_processor - INFO - Loading document: data\course_catalogs\MATH_Catalog_Fall_2025.pdf
+2025-09-27 06:08:48,389 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\MATH_Catalog_Fall_2025.pdf
+2025-09-27 06:08:48,390 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 06:08:48,392 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 06:08:48,392 - app.main - INFO - Adding 37 document chunks to vector store
+2025-09-27 06:08:48,393 - app.services.vector_store - INFO - Adding 37 documents to vector store
+2025-09-27 06:08:52,915 - app.services.vector_store - INFO - Successfully added 37 documents to vector store
+2025-09-27 06:09:02,819 - app.main - INFO - Shutting down IntelliCourse application...
+2025-09-27 06:09:10,164 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 06:09:10,164 - app.main - INFO - Initializing services...
+2025-09-27 06:09:10,164 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 06:09:11,280 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 06:09:14,026 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 06:09:14,026 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 06:09:19,064 - app.services.vector_store - INFO - Pinecone index initialized successfully
+2025-09-27 06:09:19,065 - app.services.retriever - INFO - Initializing Google Gemini LLM
+2025-09-27 06:09:19,085 - app.services.retriever - INFO - LLM initialized successfully
+2025-09-27 06:09:19,090 - app.services.agent - INFO - Agent components initialized successfully
+2025-09-27 06:09:19,090 - app.main - INFO - Services initialized successfully
+2025-09-27 06:09:20,091 - app.main - INFO - Vector store contains 148 vectors
+2025-09-27 06:09:20,091 - app.main - INFO - Application startup completed successfully
+2025-09-27 06:09:20,094 - app.main - INFO - Found 4 PDF files to process
+2025-09-27 06:09:20,094 - app.main - INFO - Processing BIO_Catalog_Fall_2025.pdf
+2025-09-27 06:09:20,094 - app.services.document_processor - INFO - Loading document: data\course_catalogs\BIO_Catalog_Fall_2025.pdf
+2025-09-27 06:09:20,375 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\BIO_Catalog_Fall_2025.pdf
+2025-09-27 06:09:20,375 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 06:09:20,377 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 06:09:20,377 - app.main - INFO - Processing BUS_Catalog_Fall_2025.pdf
+2025-09-27 06:09:20,378 - app.services.document_processor - INFO - Loading document: data\course_catalogs\BUS_Catalog_Fall_2025.pdf
+2025-09-27 06:09:20,678 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\BUS_Catalog_Fall_2025.pdf
+2025-09-27 06:09:20,679 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 06:09:20,680 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 06:09:20,680 - app.main - INFO - Processing CS_Catalog_Fall_2025.pdf
+2025-09-27 06:09:20,681 - app.services.document_processor - INFO - Loading document: data\course_catalogs\CS_Catalog_Fall_2025.pdf
+2025-09-27 06:09:21,112 - app.services.document_processor - INFO - Loaded 5 pages from data\course_catalogs\CS_Catalog_Fall_2025.pdf
+2025-09-27 06:09:21,112 - app.services.document_processor - INFO - Splitting 5 documents into chunks
+2025-09-27 06:09:21,114 - app.services.document_processor - INFO - Created 13 document chunks
+2025-09-27 06:09:21,115 - app.main - INFO - Processing MATH_Catalog_Fall_2025.pdf
+2025-09-27 06:09:21,115 - app.services.document_processor - INFO - Loading document: data\course_catalogs\MATH_Catalog_Fall_2025.pdf
+2025-09-27 06:09:21,304 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\MATH_Catalog_Fall_2025.pdf
+2025-09-27 06:09:21,304 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 06:09:21,306 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 06:09:21,306 - app.main - INFO - Adding 37 document chunks to vector store
+2025-09-27 06:09:21,306 - app.services.vector_store - INFO - Adding 37 documents to vector store
+2025-09-27 06:09:25,605 - app.services.vector_store - INFO - Successfully added 37 documents to vector store
+2025-09-27 06:11:28,285 - app.main - INFO - Shutting down IntelliCourse application...
+2025-09-27 06:11:35,837 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 06:11:35,837 - app.main - INFO - Initializing services...
+2025-09-27 06:11:35,837 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 06:11:36,879 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 06:11:40,389 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 06:11:40,389 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 06:11:46,351 - app.services.vector_store - INFO - Pinecone index initialized successfully
+2025-09-27 06:11:46,352 - app.services.retriever - INFO - Initializing Google Gemini LLM
+2025-09-27 06:11:46,375 - app.services.retriever - INFO - LLM initialized successfully
+2025-09-27 06:11:46,380 - app.services.agent - INFO - Agent components initialized successfully
+2025-09-27 06:11:46,380 - app.main - INFO - Services initialized successfully
+2025-09-27 06:11:47,710 - app.main - INFO - Vector store contains 185 vectors
+2025-09-27 06:11:47,710 - app.main - INFO - Application startup completed successfully
+2025-09-27 06:13:00,322 - app.main - INFO - Found 4 PDF files to process
+2025-09-27 06:13:00,323 - app.main - INFO - Processing BIO_Catalog_Fall_2025.pdf
+2025-09-27 06:13:00,323 - app.services.document_processor - INFO - Loading document: data\course_catalogs\BIO_Catalog_Fall_2025.pdf
+2025-09-27 06:13:00,691 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\BIO_Catalog_Fall_2025.pdf
+2025-09-27 06:13:00,692 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 06:13:00,693 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 06:13:00,694 - app.main - INFO - Processing BUS_Catalog_Fall_2025.pdf
+2025-09-27 06:13:00,694 - app.services.document_processor - INFO - Loading document: data\course_catalogs\BUS_Catalog_Fall_2025.pdf
+2025-09-27 06:13:00,864 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\BUS_Catalog_Fall_2025.pdf
+2025-09-27 06:13:00,864 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 06:13:00,865 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 06:13:00,866 - app.main - INFO - Processing CS_Catalog_Fall_2025.pdf
+2025-09-27 06:13:00,866 - app.services.document_processor - INFO - Loading document: data\course_catalogs\CS_Catalog_Fall_2025.pdf
+2025-09-27 06:13:01,247 - app.services.document_processor - INFO - Loaded 5 pages from data\course_catalogs\CS_Catalog_Fall_2025.pdf
+2025-09-27 06:13:01,247 - app.services.document_processor - INFO - Splitting 5 documents into chunks
+2025-09-27 06:13:01,251 - app.services.document_processor - INFO - Created 13 document chunks
+2025-09-27 06:13:01,251 - app.main - INFO - Processing MATH_Catalog_Fall_2025.pdf
+2025-09-27 06:13:01,251 - app.services.document_processor - INFO - Loading document: data\course_catalogs\MATH_Catalog_Fall_2025.pdf
+2025-09-27 06:13:01,432 - app.services.document_processor - INFO - Loaded 3 pages from data\course_catalogs\MATH_Catalog_Fall_2025.pdf
+2025-09-27 06:13:01,433 - app.services.document_processor - INFO - Splitting 3 documents into chunks
+2025-09-27 06:13:01,435 - app.services.document_processor - INFO - Created 8 document chunks
+2025-09-27 06:13:01,435 - app.main - INFO - Adding 37 document chunks to vector store
+2025-09-27 06:13:01,436 - app.services.vector_store - INFO - Adding 37 documents to vector store
+2025-09-27 06:13:06,755 - app.services.vector_store - INFO - Successfully added 37 documents to vector store
+2025-09-27 06:13:26,545 - app.api.endpoints.chat - INFO - Processing chat query: 'Can you tell me who teaches the course Introduction to Programming (CS 101) and does the course have...'
+2025-09-27 06:13:26,545 - app.services.agent - INFO - Agent processing query: 'Can you tell me who teaches the course Introductio...'
+2025-09-27 06:13:26,546 - app.services.agent - INFO - Classifying query: 'Can you tell me who teaches the course Introductio...'
+2025-09-27 06:13:27,935 - app.services.agent - INFO - Query classified as: course_related
+2025-09-27 06:13:27,935 - app.services.agent - INFO - Processing course-related query
+2025-09-27 06:13:27,935 - app.services.retriever - INFO - Retrieving context for course-related query: 'Can you tell me who teaches the course Introductio...'
+2025-09-27 06:13:27,936 - app.services.vector_store - INFO - Performing similarity search with scores for query: 'Can you tell me who teaches the course Introductio...'
+2025-09-27 06:13:28,268 - app.services.vector_store - INFO - Found 4 similar documents with scores
+2025-09-27 06:13:28,268 - app.services.retriever - INFO - Retrieved 4 relevant documents
+2025-09-27 06:13:28,269 - app.services.retriever - INFO - Generating answer using LLM
+2025-09-27 06:13:32,945 - app.services.retriever - INFO - Answer generated successfully
+2025-09-27 06:13:32,945 - app.services.agent - INFO - Agent processing completed successfully
+2025-09-27 06:13:32,946 - app.utils.helpers - INFO - Query stats: {'query_length': 119, 'source_tool': 'course_retriever', 'query_type': 'course_related', 'processing_time': 0, 'context_count': 4}
+2025-09-27 06:13:32,946 - app.api.endpoints.chat - INFO - Chat query processed successfully
+2025-09-27 06:13:32,946 - app.utils.helpers - INFO - chat_endpoint executed in 6.40 seconds
+2025-09-27 06:14:25,811 - app.api.endpoints.chat - INFO - Processing chat query: 'List out the courses thought in CS...'
+2025-09-27 06:14:25,811 - app.services.agent - INFO - Agent processing query: 'List out the courses thought in CS...'
+2025-09-27 06:14:25,811 - app.services.agent - INFO - Classifying query: 'List out the courses thought in CS...'
+2025-09-27 06:14:26,446 - app.services.agent - INFO - Query classified as: course_related
+2025-09-27 06:14:26,446 - app.services.agent - INFO - Processing course-related query
+2025-09-27 06:14:26,446 - app.services.retriever - INFO - Retrieving context for course-related query: 'List out the courses thought in CS...'
+2025-09-27 06:14:26,447 - app.services.vector_store - INFO - Performing similarity search with scores for query: 'List out the courses thought in CS...'
+2025-09-27 06:14:26,671 - app.services.vector_store - INFO - Found 4 similar documents with scores
+2025-09-27 06:14:26,672 - app.services.retriever - INFO - Retrieved 4 relevant documents
+2025-09-27 06:14:26,672 - app.services.retriever - INFO - Generating answer using LLM
+2025-09-27 06:14:28,890 - app.services.retriever - INFO - Answer generated successfully
+2025-09-27 06:14:28,891 - app.services.agent - INFO - Agent processing completed successfully
+2025-09-27 06:14:28,891 - app.utils.helpers - INFO - Query stats: {'query_length': 34, 'source_tool': 'course_retriever', 'query_type': 'course_related', 'processing_time': 0, 'context_count': 4}
+2025-09-27 06:14:28,891 - app.api.endpoints.chat - INFO - Chat query processed successfully
+2025-09-27 06:14:28,891 - app.utils.helpers - INFO - chat_endpoint executed in 3.08 seconds
+2025-09-27 06:24:16,251 - app.main - INFO - Shutting down IntelliCourse application...
+2025-09-27 06:25:06,697 - app.main - INFO - Starting IntelliCourse application...
+2025-09-27 06:25:06,697 - app.main - INFO - Initializing services...
+2025-09-27 06:25:06,697 - app.services.vector_store - INFO - Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 06:25:15,494 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-09-27 06:25:18,459 - app.services.vector_store - INFO - Embedding model initialized successfully
+2025-09-27 06:25:18,460 - app.services.vector_store - INFO - Initializing Pinecone connection
+2025-09-27 06:25:19,608 - app.services.vector_store - INFO - Pinecone index initialized successfully
+2025-09-27 06:25:19,619 - app.services.retriever - INFO - Initializing Google Gemini LLM
+2025-09-27 06:25:19,664 - app.services.retriever - INFO - LLM initialized successfully
+2025-09-27 06:25:19,667 - app.services.agent - INFO - Agent components initialized successfully
+2025-09-27 06:25:19,668 - app.main - INFO - Services initialized successfully
+2025-09-27 06:25:20,963 - app.main - INFO - Vector store contains 212 vectors
+2025-09-27 06:25:20,963 - app.main - INFO - Application startup completed successfully
+2025-09-27 06:28:10,597 - app.api.endpoints.chat - INFO - Processing chat query: 'What is the job market like for software engineers...'
+2025-09-27 06:28:10,597 - app.services.agent - INFO - Agent processing query: 'What is the job market like for software engineers...'
+2025-09-27 06:28:10,598 - app.services.agent - INFO - Classifying query: 'What is the job market like for software engineers...'
+2025-09-27 06:28:12,660 - app.services.agent - INFO - Query classified as: general_knowledge
+2025-09-27 06:28:12,660 - app.services.agent - INFO - Processing general knowledge query with web search
+2025-09-27 06:28:28,408 - app.services.agent - INFO - Agent processing completed successfully
+2025-09-27 06:28:28,409 - app.utils.helpers - INFO - Query stats: {'query_length': 50, 'source_tool': 'web_search', 'query_type': 'general_knowledge', 'processing_time': 0, 'context_count': 3}
+2025-09-27 06:28:28,409 - app.api.endpoints.chat - INFO - Chat query processed successfully
+2025-09-27 06:28:28,409 - app.utils.helpers - INFO - chat_endpoint executed in 17.81 seconds

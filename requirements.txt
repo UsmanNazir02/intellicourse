@@ -1,0 +1,44 @@
+# FastAPI and server
+fastapi
+uvicorn
+python-multipart
+
+# LangChain and LangGraph - Let pip resolve versions
+langchain
+langchain-community
+langchain-google-genai
+langgraph
+langchain-huggingface
+
+# Vector Database
+pinecone-client
+
+# Document Processing
+pypdf
+python-docx
+
+# Embedding and ML
+sentence-transformers
+transformers
+torch
+
+# Web Search
+tavily-python
+
+# Environment and Configuration
+python-dotenv
+pydantic
+pydantic-settings
+
+# Utilities
+requests
+aiohttp
+
+# Development and Testing
+pytest
+pytest-asyncio
+black
+flake8
+
+# Logging
+structlog
